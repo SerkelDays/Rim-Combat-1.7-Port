@@ -80,7 +80,7 @@ Rim Combat 在 MCO / BFCO 等现代动画框架之上构建一套**资源驱动�
 
 **必须：**
 
-- SKSE 1.6.629+
+- SKSE 1.7.104+
 - Address Library
 - OAR (Open Animation Replacer)
 - MCO 或 BFCO
