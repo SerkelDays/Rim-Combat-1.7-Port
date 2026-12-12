@@ -13,7 +13,7 @@ public:
 
     const auto func = REL::Relocation<std::uintptr_t>{REL::VariantID(35565, 36564, 0x5BAB10)}.address();
     const auto hook = CallSite::Resolve("MainUpdate", func,
-                                        REL::VariantOffset(0x748, 0xc26, 0x7ee).offset(), 0);
+                                        REL::VariantOffset(0x748, 0xc26, 0x7ee).offset(), 0xC38);
     if (!hook)
       return;
     _MainUpdate = trampoline.write_call<5>(hook, MainUpdate);
@@ -85,11 +85,11 @@ public:
     std::uintptr_t addr = REL::VariantID(42832, 44001, 0).address();
 
     const auto weaponSite = CallSite::Resolve(
-        "WeaponDamage", addr, REL::VariantOffset(0x1A5, 0x1A4, 0x0).offset(), 0);
+        "WeaponDamage", addr, REL::VariantOffset(0x1A5, 0x1A4, 0x0).offset(), 0x1A4);
     const auto bashSite = CallSite::Resolve(
-        "BashDamage", addr, REL::VariantOffset(0x22F, 0x226, 0x0).offset(), 0);
+        "BashDamage", addr, REL::VariantOffset(0x22F, 0x226, 0x0).offset(), 0x226);
     const auto unarmedSite = CallSite::Resolve(
-        "UnarmedDamage", addr, REL::VariantOffset(0x26A, 0x24D, 0x0).offset(), 0);
+        "UnarmedDamage", addr, REL::VariantOffset(0x26A, 0x24D, 0x0).offset(), 0x24D);
 
     if (weaponSite)
       _GetWeaponDamage = trampoline.write_call<5>(weaponSite, GetWeaponDamage);
@@ -192,7 +192,7 @@ public:
 
     const auto hook = CallSite::Resolve(
         "EquipObject", REL::VariantID(37938, 38894, 0).address(),
-        REL::VariantOffset(0xE5, 0x170, 0x0).offset(), 0);
+        REL::VariantOffset(0xE5, 0x170, 0x0).offset(), 0x170);
     if (!hook)
       return;
 
@@ -216,7 +216,7 @@ public:
 
     const auto hook = CallSite::Resolve(
         "UnequipObject", REL::VariantID(37945, 38901, 0).address(),
-        REL::VariantOffset(0x138, 0x1B9, 0x0).offset(), 0);
+        REL::VariantOffset(0x138, 0x1B9, 0x0).offset(), 0x1B9);
     if (!hook)
       return;
 
