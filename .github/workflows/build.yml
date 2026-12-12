@@ -2,7 +2,7 @@ name: Compilar DLL
 on: [push, workflow_dispatch]
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
       - name: Descargar CommonLibSSE-NG (versión fija)
