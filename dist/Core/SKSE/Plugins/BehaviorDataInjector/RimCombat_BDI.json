@@ -1,0 +1,72 @@
+[
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimBlock"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimDamage"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kInt",
+        "name": "RimCombat_StaggerLevel",
+        "value": 0
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimStagger"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimStamina"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimPoise"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimPosture"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kInt",
+        "name": "RimCombat_WeaponArtID",
+        "value": 0
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kInt",
+        "name": "RimCombat_WeaponArtState",
+        "value": 0
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimWeaponArt"
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kInt",
+        "name": "RimCombat_ExecutorWeapon",
+        "value": 0
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kInt",
+        "name": "RimCombat_VictimRace",
+        "value": 0
+    },
+    {
+        "projectPath": "Actors",
+        "type": "kEvent",
+        "name": "RimExecution"
+    }
+]

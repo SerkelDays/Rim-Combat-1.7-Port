@@ -1,0 +1,351 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Acook1e/RimCombat/main/scripts/WeaponArt.schema.json",
+    "Lion's Claw": {
+        "name": "狮子斩",
+        "description": "向空中跃起后向前方斩击",
+        "weapons": [],
+        "availableWeapon": [
+            "Heavy",
+            "Slash"
+        ],
+        "consumePoint": 5,
+        "unlockLevel": 5,
+        "ownAtStart": true,
+        "needPrepare": false,
+        "stages": {
+            "1": {
+                "manaCost": 28.0,
+                "minMana": 22.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.2,
+                        "damageMult": 0.3,
+                        "poiseDamageMult": 0.25,
+                        "postureDamageMult": 0.3,
+                        "subStaminaMult": 0.3,
+                        "subDamageMult": 0.15,
+                        "subPoiseDamageMult": 0.15,
+                        "subPostureDamageMult": 0.2
+                    },
+                    "2": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": true,
+                        "staminaMult": 1.2,
+                        "damageMult": 2.2,
+                        "poiseDamageMult": 3.0,
+                        "postureDamageMult": 2.5,
+                        "subStaminaMult": 2.0,
+                        "subDamageMult": 1.0,
+                        "subPoiseDamageMult": 1.5,
+                        "subPostureDamageMult": 1.2
+                    }
+                }
+            }
+        }
+    },
+    "Unsheathe": {
+        "name": "居合",
+        "description": "收刀入鞘，根据轻重攻击使出不同的派生攻击",
+        "weapons": [],
+        "availableWeapon": [
+            "Normal",
+            "Katana"
+        ],
+        "consumePoint": 1,
+        "unlockLevel": 0,
+        "ownAtStart": true,
+        "needPrepare": true,
+        "stages": {
+            "1": {
+                "manaCost": 12.0,
+                "minMana": 8.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.8,
+                        "damageMult": 2.0,
+                        "poiseDamageMult": 1.5,
+                        "postureDamageMult": 2.0,
+                        "subStaminaMult": 1.2,
+                        "subDamageMult": 1.0,
+                        "subPoiseDamageMult": 0.8,
+                        "subPostureDamageMult": 1.0
+                    }
+                }
+            },
+            "2": {
+                "manaCost": 16.0,
+                "minMana": 12.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": true,
+                        "staminaMult": 0.8,
+                        "damageMult": 1.3,
+                        "poiseDamageMult": 1.5,
+                        "postureDamageMult": 1.5,
+                        "subStaminaMult": 1.5,
+                        "subDamageMult": 0.7,
+                        "subPoiseDamageMult": 0.8,
+                        "subPostureDamageMult": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "Double Slash": {
+        "name": "二连斩",
+        "description": "快速斩击两次，可衔接多次攻击",
+        "weapons": [],
+        "availableWeapon": [
+            "Light",
+            "Normal",
+            "Heavy",
+            "Slash"
+        ],
+        "consumePoint": 2,
+        "unlockLevel": 0,
+        "ownAtStart": true,
+        "needPrepare": false,
+        "stages": {
+            "1": {
+                "manaCost": 10.0,
+                "minMana": 7.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.5,
+                        "damageMult": 0.5,
+                        "poiseDamageMult": 0.4,
+                        "postureDamageMult": 0.5,
+                        "subStaminaMult": 0.8,
+                        "subDamageMult": 0.35,
+                        "subPoiseDamageMult": 0.25,
+                        "subPostureDamageMult": 0.35
+                    },
+                    "2": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.5,
+                        "damageMult": 0.6,
+                        "poiseDamageMult": 0.45,
+                        "postureDamageMult": 0.6,
+                        "subStaminaMult": 0.8,
+                        "subDamageMult": 0.4,
+                        "subPoiseDamageMult": 0.3,
+                        "subPostureDamageMult": 0.4
+                    }
+                }
+            },
+            "2": {
+                "manaCost": 12.0,
+                "minMana": 8.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.6,
+                        "damageMult": 0.7,
+                        "poiseDamageMult": 0.5,
+                        "postureDamageMult": 0.7,
+                        "subStaminaMult": 0.9,
+                        "subDamageMult": 0.45,
+                        "subPoiseDamageMult": 0.35,
+                        "subPostureDamageMult": 0.45
+                    },
+                    "2": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.6,
+                        "damageMult": 0.8,
+                        "poiseDamageMult": 0.55,
+                        "postureDamageMult": 0.8,
+                        "subStaminaMult": 0.9,
+                        "subDamageMult": 0.5,
+                        "subPoiseDamageMult": 0.4,
+                        "subPostureDamageMult": 0.5
+                    },
+                    "3": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.6,
+                        "damageMult": 0.9,
+                        "poiseDamageMult": 0.6,
+                        "postureDamageMult": 0.9,
+                        "subStaminaMult": 0.9,
+                        "subDamageMult": 0.55,
+                        "subPoiseDamageMult": 0.45,
+                        "subPostureDamageMult": 0.55
+                    }
+                }
+            },
+            "3": {
+                "manaCost": 8.0,
+                "minMana": 5.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 0.8,
+                        "damageMult": 1.5,
+                        "poiseDamageMult": 1.2,
+                        "postureDamageMult": 1.5,
+                        "subStaminaMult": 1.2,
+                        "subDamageMult": 0.8,
+                        "subPoiseDamageMult": 0.6,
+                        "subPostureDamageMult": 0.8
+                    }
+                }
+            }
+        }
+    },
+    "Giant Hunting": {
+        "name": "狩猎巨人",
+        "description": "向前方突袭，对路径上的敌人造成伤害",
+        "weapons": [],
+        "availableWeapon": [
+            "Heavy",
+            "Thrust"
+        ],
+        "consumePoint": 7,
+        "unlockLevel": 5,
+        "ownAtStart": true,
+        "needPrepare": false,
+        "stages": {
+            "1": {
+                "manaCost": 35.0,
+                "minMana": 30.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": true,
+                        "staminaMult": 0.2,
+                        "damageMult": 0.2,
+                        "poiseDamageMult": 0.2,
+                        "postureDamageMult": 0.3,
+                        "subStaminaMult": 0.2,
+                        "subDamageMult": 0.1,
+                        "subPoiseDamageMult": 0.1,
+                        "subPostureDamageMult": 0.2
+                    },
+                    "2": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": true,
+                        "staminaMult": 1.5,
+                        "damageMult": 2.5,
+                        "poiseDamageMult": 3.0,
+                        "postureDamageMult": 2.5,
+                        "subStaminaMult": 1.5,
+                        "subDamageMult": 1.2,
+                        "subPoiseDamageMult": 1.5,
+                        "subPostureDamageMult": 1.2
+                    }
+                }
+            }
+        }
+    },
+    "Impaling Thrust": {
+        "name": "贯穿",
+        "description": "快速向前突刺，对路径上的敌人造成伤害",
+        "weapons": [],
+        "availableWeapon": [
+            "Thrust"
+        ],
+        "consumePoint": 2,
+        "unlockLevel": 0,
+        "ownAtStart": true,
+        "needPrepare": false,
+        "stages": {
+            "1": {
+                "manaCost": 14.0,
+                "minMana": 10.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": true,
+                        "staminaMult": 1.0,
+                        "damageMult": 2.0,
+                        "poiseDamageMult": 2.5,
+                        "postureDamageMult": 2.5,
+                        "subStaminaMult": 2.2,
+                        "subDamageMult": 0.9,
+                        "subPoiseDamageMult": 1.2,
+                        "subPostureDamageMult": 1.0
+                    }
+                }
+            }
+        }
+    },
+    "Vacuum Slash": {
+        "name": "真空斩",
+        "description": "向前方斩击，对路径上的敌人造成伤害",
+        "weapons": [],
+        "availableWeapon": [
+            "Normal",
+            "Heavy",
+            "Slash"
+        ],
+        "consumePoint": 25,
+        "unlockLevel": 50,
+        "ownAtStart": true,
+        "needPrepare": false,
+        "stages": {
+            "1": {
+                "manaCost": 26.0,
+                "minMana": 20.0,
+                "attacks": {
+                    "1": {
+                        "left": false,
+                        "right": true,
+                        "powerAttack": false,
+                        "staminaMult": 1.2,
+                        "damageMult": 2.0,
+                        "poiseDamageMult": 2.5,
+                        "postureDamageMult": 2.0,
+                        "subStaminaMult": 2.0,
+                        "subDamageMult": 1.0,
+                        "subPoiseDamageMult": 1.2,
+                        "subPostureDamageMult": 1.0
+                    }
+                }
+            }
+        },
+        "spells": {
+            "VacuumChop": {
+                "mod": "EldenSkyrim_RimSkills.esp",
+                "formID": "0xBA21",
+                "effectiveness": 1.0,
+                "stdMagnitude": 25.0,
+                "factor": 10.0,
+                "skill": "OneHanded",
+                "selfCast": false
+            },
+            "VacuumSliceCharge": {
+                "mod": "EldenSkyrim_RimSkills.esp",
+                "formID": "0xB3C7",
+                "effectiveness": 1.0,
+                "stdMagnitude": 40.0,
+                "factor": 1.0,
+                "skill": "OneHanded",
+                "selfCast": false
+            }
+        }
+    }
+}

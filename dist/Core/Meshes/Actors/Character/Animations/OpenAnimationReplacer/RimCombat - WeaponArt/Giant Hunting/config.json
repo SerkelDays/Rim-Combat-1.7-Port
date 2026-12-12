@@ -1,0 +1,37 @@
+{
+  "name": "Gaint Hunting",
+  "description": "None",
+  "priority": 2064141067,
+  "conditions": [
+    {
+      "condition": "AND",
+      "requiredVersion": "1.0.0.0",
+      "Conditions": [
+        {
+          "condition": "CompareValues",
+          "requiredVersion": "1.0.0.0",
+          "Value A": {
+            "graphVariable": "RimCombat_WeaponArtID",
+            "graphVariableType": "Int"
+          },
+          "Comparison": "==",
+          "Value B": {
+            "value": 316394820
+          }
+        },
+        {
+          "condition": "CompareValues",
+          "requiredVersion": "1.0.0.0",
+          "Value A": {
+            "graphVariable": "RimCombat_WeaponArtState",
+            "graphVariableType": "Int"
+          },
+          "Comparison": "==",
+          "Value B": {
+            "value": 2
+          }
+        }
+      ]
+    }
+  ]
+}

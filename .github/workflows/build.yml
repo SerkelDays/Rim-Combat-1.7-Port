@@ -1,0 +1,27 @@
+name: Compilar DLL
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar CommonLibSSE-NG (versión fija)
+        shell: bash
+        run: |
+          rm -rf extern/CommonLibSSE-NG
+          git clone https://github.com/alandtse/CommonLibVR.git extern/CommonLibSSE-NG
+          git -C extern/CommonLibSSE-NG checkout 98f770bff0b3ea4e3be5be4a12b2cf385c270554
+          git -C extern/CommonLibSSE-NG submodule update --init --recursive
+      - uses: xmake-io/github-action-setup-xmake@v1
+        with:
+          xmake-version: "3.0.5"
+      - name: Compilar
+        run: |
+          xmake f -m release -y
+          xmake -y
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RimCombat-DLL
+          path: |
+            dist/Core/SKSE/Plugins/RimCombat.dll
+            dist/Core/SKSE/Plugins/RimCombat.pdb
