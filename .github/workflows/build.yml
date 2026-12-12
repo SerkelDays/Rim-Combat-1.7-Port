@@ -17,7 +17,7 @@ jobs:
           xmake-version: "3.0.5"
       - name: Compilar
         run: |
-          xmake f -m release -y
+          xmake f -m release --skyrim_vr=n -y
           xmake -y
       - uses: actions/upload-artifact@v4
         with:
