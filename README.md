@@ -2,6 +2,6 @@
 
 >Yeah, it’s all
 
-License
+# License
 
-MIT License. See LICENSE.
+MIT License. See [LICENSE](https://github.com/SerkelDays/Rim-Combat-1.7-Port/blob/main/LICENSE).
